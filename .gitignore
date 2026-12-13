@@ -1,0 +1,7 @@
+archive/
+archive.zip
+output/*.parquet
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+TASK_SPEC_UZ.md
